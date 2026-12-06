@@ -1,0 +1,26 @@
+# brew style and brew audit for the casks of this tap. Casks/poimen.rb is written by the release workflow of
+# GravionLabs/poimen (job `homebrew`, scripts/homebrew-cask.sh) after each stable release.
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: brew style and audit
+    runs-on: macos-latest
+    steps:
+      - name: Set up Homebrew
+        uses: Homebrew/actions/setup-homebrew@b5774e604ae5b43db5b6eb59a831cb604f1ce660 # main
+
+      - name: brew style
+        run: brew style --cask gravionlabs/tap/poimen
+
+      - name: brew audit
+        run: brew audit --cask --strict --online gravionlabs/tap/poimen
