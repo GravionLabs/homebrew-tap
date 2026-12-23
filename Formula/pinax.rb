@@ -1,28 +1,27 @@
 class Pinax < Formula
   desc "Local read mirror of GitHub issues for coding agents"
   homepage "https://gravionlabs.github.io/pinax/"
-  version "0.20.0"
   license any_of: ["Apache-2.0", "MIT"]
 
   on_macos do
     on_arm do
-      url "https://github.com/GravionLabs/pinax/releases/download/v#{version}/pinax-aarch64-apple-darwin.tar.gz"
-      sha256 "2f6bf47f3ede7322f9ee9de34fa3bfb12d93ef559e639be0b03b5b0067d4cdf5"
+      url "https://github.com/GravionLabs/pinax/releases/download/v0.20.1/pinax-aarch64-apple-darwin.tar.gz"
+      sha256 "bd5d431b4ccea4c589dcef0035fcc1f6a1c6a0c280807052e5486bd6f2fc9351"
     end
     on_intel do
-      url "https://github.com/GravionLabs/pinax/releases/download/v#{version}/pinax-x86_64-apple-darwin.tar.gz"
-      sha256 "7fc4243dbf452dc78886d4460b2425b1326e1b196566a035343c2e13d4e91f1b"
+      url "https://github.com/GravionLabs/pinax/releases/download/v0.20.1/pinax-x86_64-apple-darwin.tar.gz"
+      sha256 "1e51705a0c6c6cfaec47a74ee4fa12c1c954b6c0e6ac6519d5924ca416524257"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/GravionLabs/pinax/releases/download/v#{version}/pinax-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "d5fd5a1763b2f869af4418f4d738fe983ee4f3d1726f709dbabcd43817dd9b54"
+      url "https://github.com/GravionLabs/pinax/releases/download/v0.20.1/pinax-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "71420f35e7894a2f2009096e2eddd565b406854f5e6e8ae056c7eb4b71097ec4"
     end
     on_intel do
-      url "https://github.com/GravionLabs/pinax/releases/download/v#{version}/pinax-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "9fd160159d96ae2d5f453440505631f16151bd30ac1e6d82c4186cc997c8f04c"
+      url "https://github.com/GravionLabs/pinax/releases/download/v0.20.1/pinax-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "e5a8d3bece64cd5bf0092669c98d1c65d6f50e86f6da8ca7305ccde4826508ee"
     end
   end
 
