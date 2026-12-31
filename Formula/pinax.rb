@@ -5,23 +5,23 @@ class Pinax < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/GravionLabs/pinax/releases/download/v0.27.0/pinax-aarch64-apple-darwin.tar.gz"
-      sha256 "7651b738a7fcb5ad701f5e5f971c8a8d14c0f599432fc319ffefa6349a5da562"
+      url "https://github.com/GravionLabs/pinax/releases/download/v0.27.1/pinax-aarch64-apple-darwin.tar.gz"
+      sha256 "b8f949f962daac812158b3701e05bcc62dbef4b1ea4b87a148c7e22a464394ac"
     end
     on_intel do
-      url "https://github.com/GravionLabs/pinax/releases/download/v0.27.0/pinax-x86_64-apple-darwin.tar.gz"
-      sha256 "2b8f931dae13c9176f55f98b115f8c3318b79c9a605a9c7153c5f0a613dd77b5"
+      url "https://github.com/GravionLabs/pinax/releases/download/v0.27.1/pinax-x86_64-apple-darwin.tar.gz"
+      sha256 "dbc28a255bcb361a9197a59056ef55965be102fcf2ed2d752bffb8e888c36e6b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/GravionLabs/pinax/releases/download/v0.27.0/pinax-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "606057f097158d380dd3ad97740f9f53b3c75a801f6936cc0656bcdbb24989f6"
+      url "https://github.com/GravionLabs/pinax/releases/download/v0.27.1/pinax-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "7b3763f63d738b8b93ed636b8a93d89e76bf9e9a041a3e1a2ffba76db74b0c5c"
     end
     on_intel do
-      url "https://github.com/GravionLabs/pinax/releases/download/v0.27.0/pinax-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "7918297845f961cf3a2bab113e30074c4f96ca60ac7300b4bde9dadaaceb715b"
+      url "https://github.com/GravionLabs/pinax/releases/download/v0.27.1/pinax-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "ba29088c1ca44fad22b6399f75a05fcb981f884989390f32a60146e8bf98e4d9"
     end
   end
 
