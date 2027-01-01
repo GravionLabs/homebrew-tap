@@ -1,6 +1,6 @@
 cask "poimen" do
-  version "0.89.0"
-  sha256 "19204064a2e021584bb67fad7b0639e80d4d92d526e58c0f450e2a810f979864"
+  version "0.90.0"
+  sha256 "bd417d19c6d5843f6b3732e616386c192cf1de2ddc2c9b9d5c987ded7e8bcef2"
 
   url "https://github.com/GravionLabs/poimen/releases/download/v#{version}/poimen_#{version}_aarch64.dmg"
   name "poimen"
